@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISAAC W Portfolio</title>
+    <link rel="icon" type="image/png" href="img/iconPortfolio.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<!-- Loading Screen -->
+    <div id="loadingScreen">
+        <img src="img/iconPortfolio.png" alt="Loading Icon" id="loadingIcon">
+        <span id="loadingText">The Website is loading...</span>
+        <div id="loadingBar">
+            <div id="loadingProgress">
+                <img src="img/loadingProgressIcon.png" alt="Loading Progress Icon" id="loadingProgressIcon">
+            </div>
+        </div>
+        <span id="loadingPercent">0%</span>
+    </div>
+
+    <header>
+<!-- Title Area -->
+        <div id="titleArea">
+            <img src="img/iconPortfolio.png" alt="Portfolio Icon" id="iconPortfolio">
+            <div id="titleText">
+                <h1>Welcome to My Portfolio</h1>
+                <p>Wish everyone can get to know me a little better!</p>
+            </div>
+        </div>
+<!-- Navigation Bar -->
+        <div class="navContainer">
+            <a href="#about">About Me</a>
+            <a href="#skills">My Skills</a>
+            <a href="#belief">My Belief</a>
+            <a href="#projects">Projects</a>
+            <a href="#journey">Journey</a>
+            <a href="#contact">Contact Me</a>
+        </div>
+    </header>
+    <main>
+<!-- About Me Section -->
+        <section class="section" id="about">
+            <div id="aboutContainer">
+                <h2>About Me</h2>
+                <h3>My name is <span>Isaac Wong</span>. 
+                    I'm a passionate beginner developer who 
+                    loves to create innovative solutions.</h3>
+                    <p>I'm interested in web development, artificial intelligence, 
+                        digital art, and game development. These four interests 
+                        keep me curious, and they push me to keep learning and 
+                        improving my programming skills every day.</p>
+                    <p>I'm still early in my journey, so yes, I still Google error 
+                        messages and celebrate when a bug finally disappears. 
+                        But I take every line of code seriously, and I'm happy to 
+                        learn from anyone who is willing to teach me.</p>
+                    <div id="quote">"Every expert was once a beginner who refused to quit."</div>
+            </div>
+        </section>
+<!-- My Skills Section -->
+        <section class="section" id="skills">
+            <div id="skillsContainer">
+                <h2>My Skills</h2>
+                <h3>What I work with:</h3>
+                <p>I'm still building my toolbox, but every tool here is one 
+                    I've actually practiced with. Drag the cards to see them all!</p>
+                <div id="skillsArea">
+                    <div class="skillsCard"><img src="img/iconHTML.png" 
+                        alt="HTML Icon" class="skillsIcon">
+                        <span class="skills">HTML</span></div>
+                    <div class="skillsCard"><img src="img/iconCSS.png" 
+                        alt="CSS Icon" class="skillsIcon">
+                        <span class="skills">CSS</span></div>
+                    <div class="skillsCard"><img src="img/iconJavaScript.png" 
+                        alt="JavaScript Icon" class="skillsIcon">
+                        <span class="skills">JavaScript</span></div>
+                    <div class="skillsCard"><img src="img/iconPython.png" 
+                        alt="Python Icon" class="skillsIcon">
+                        <span class="skills">Python</span></div>
+                    <div class="skillsCard"><img src="img/iconSQL.png" 
+                        alt="SQL Icon" class="skillsIcon">
+                        <span class="skills">SQL</span></div>
+                </div>
+            </div>
+        </section>
+<!-- My Belief Section -->
+        <section class="section" id="belief">
+            <h2>What I Believe</h2>
+            <h3>My little rules as a developer:</h3>
+            <div id="beliefArea">
+                <div class="beliefCard">Keep learning, even when it's hard.</div>
+                <div class="beliefCard">Read the error message first. It's usually trying to help.</div>
+                <div class="beliefCard">Clean code is a kindness to the next reader.</div>
+                <div class="beliefCard">Ask questions. Nobody learned everything alone.</div>
+            </div>
+        </section>
+<!-- My Projects Section -->
+        <section class="section" id="projects">
+            <div id="projectsContainer">
+                <h2>My Projects</h2>
+                <h3>The projects that I work on:</h3>
+                <p>Every big project starts as a small idea and a lot of 
+                    trial and error. Here is what I'm building right now, 
+                    and more is on the way.</p>
+                <div id="projectsArea">
+                    <div class="projectCard">
+                        <h4>Project 1  (<img src="img/iconMrPhone.png" 
+                            alt="MrPhone Icon" class="projectIcon"> MrPhone)</h4>
+                        <div class="cardP">This project is a website for provide recommendations 
+                            for the best mobile phones and other smart devices based 
+                            on the user's budget and needs. </div>
+                        <a href="https://isaacwonghx-crypto.github.io/IsaacW-First-Project-MrPhone/" class="projectLink">Click Here For View Project</a>
+                    </div>
+                    <div class="projectCard" id="undoneProject">
+                        <h4>Project 2 (Undecided)</h4>
+                        <div class="cardP">Not yet complete</div>
+                        <a href="" class="projectLink">Click Here For View Project</a>
+                    </div>
+                    <div class="projectCard" id="undoneProject">
+                        <h4>Project 3 (Undecided)</h4>
+                        <div class="cardP">Not yet complete</div>
+                        <a href="" class="projectLink">Click Here For View Project</a>
+                    </div>
+                    <div class="projectCard" id="undoneProject">
+                        <h4>Project 4 (Undecided)</h4>
+                        <div class="cardP">Not yet complete</div>
+                        <a href="" class="projectLink">Click Here For View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- My Journey Section -->
+        <section class="section" id="journey">
+            <h2>My Journey</h2>
+            <h3>How I go here</h3>
+
+            <div id="journeyContainer">
+                <div id="journeyProgress"></div>
+                <div class="timelineItem active" data-reveal="right">
+                    <span>2024</span>
+                    <h4>In Secondary School,</h4>
+                    <p> I Chose computer 
+                        science as my specialization subject.</p>
+                </div>
+                <div class="timelineItem" data-reveal="right">
+                    <span>2025</span>
+                    <h4>Learning PHP Language,</h4>
+                    <p>and then successfully passed the examination.</p>
+                </div>
+                <div class="timelineItem" data-reveal="right">
+                    <span>2026</span>
+                    <h4>Started University,</h4>
+                    <p> I began my university studies in diploma in ICT.</p>
+                </div>
+                <div class="timelineItem" data-reveal="right">
+                    <span>Next</span>
+                    <h4>My next role here is,</h4>
+                    <p>Looking out some opportunities to apply and 
+                        improve my skills.</p>
+                </div>
+            </div>
+        </section>
+<!-- Contact Section -->
+        <section class="section" id="contact">
+            <div id="contactContainer">
+                <h2>Contact Me</h2>
+                <h3>Let's us know each other and make friends!!</h3>
+                <p>Whether you want to talk about code, share advice, offer an 
+                    opportunity, or just say hi, my inbox is always open. 
+                    I promise to reply faster than my programs compile.</p>
+                <div class="social">
+                    <div><a id="email" href="mailto:isaacwonghx@gmail.com">Click Here for email Me :]</a></div>
+                    <div id="linkArea">
+                        <a href="https://github.com/isaacwonghx-crypto" class="socialLink"><img src="img/iconGitHub.png" alt="GitHub Icon" class="socialIcon"> My GitHub</a>
+                        <a href="https://www.linkedin.com/in/isaac-wong-hao-xuan-4432b7420?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="socialLink"><img src="img/iconLinkedIn.png" alt="LinkedIn Icon" class="socialIcon"> My LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<!-- Footer -->
+    <footer>
+        <div id="footer">
+            <p>© 2026 Isaac Wong. Built by hand with HTML, CSS and JavaScript.</p>
+        </div>
+    </footer>
+</body>
+</html>
